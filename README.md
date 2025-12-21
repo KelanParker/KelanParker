@@ -1,4 +1,4 @@
-# Hey there! 👋💪
+# Hey there! 👋
 
 I'm **Kalana Punsara**, a web developer.
 
